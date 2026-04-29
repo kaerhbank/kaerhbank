@@ -127,17 +127,17 @@ section{position:relative;z-index:1;}
 .v-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(4.5rem,9vw,10rem);line-height:.85;color:var(--navy);}
 .v-intro{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;line-height:1.85;color:var(--mid);}
 .v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
-.vf{height:260px;perspective:1000px;cursor:pointer;}
+.vf{height:320px;perspective:1000px;cursor:pointer;}
 .vf-inner{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.4,0,.2,1);}
 .vf:hover .vf-inner{transform:rotateY(180deg);}
 .vf-front,.vf-back{position:absolute;inset:0;backface-visibility:hidden;padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;}
 .vf-front{background:var(--off);border:1px solid var(--blue);border-top:3px solid var(--mid);}
 .vf-back{background:var(--navy);border-top:3px solid var(--mid);transform:rotateY(180deg);}
 .vf-n{font-family:'DM Mono',monospace;font-size:.42rem;letter-spacing:.3em;color:var(--mid);}
-.vf-t{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:var(--navy);line-height:1.3;}
-.vf-hint{font-family:'DM Mono',monospace;font-size:.4rem;letter-spacing:.2em;color:var(--mid);text-transform:uppercase;}
-.vf-back-t{font-family:'Playfair Display',serif;font-size:.88rem;font-weight:700;color:var(--white);margin-bottom:10px;}
-.vf-back-p{font-family:'DM Mono',monospace;font-size:.56rem;line-height:1.8;color:var(--mid);}
+.vf-t{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--navy);line-height:1.3;}
+.vf-hint{font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.14em;color:var(--mid);text-transform:uppercase;}
+.vf-back-t{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:12px;}
+.vf-back-p{font-family:'DM Mono',monospace;font-size:.78rem;line-height:1.85;color:var(--mid);}
 /* MOBILE */
 @media(max-width:900px){
   .vf{height:auto;perspective:none;}
@@ -184,12 +184,12 @@ section{position:relative;z-index:1;}
 .tl::before{content:'';position:absolute;left:-56px;top:6px;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--mid);background:var(--white);transition:background .3s,transform .4s cubic-bezier(.34,1.56,.64,1);}
 .tl:hover::before{background:var(--mid);transform:scale(1.4);}
 .tl.star::before{background:var(--navy);border-color:var(--mid);width:13px;height:13px;left:-58px;top:4px;}
-.tl-d{font-family:'DM Mono',monospace;font-size:.44rem;letter-spacing:.32em;color:var(--mid);margin-bottom:5px;text-transform:uppercase;}
-.tl-r{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:2px;}
-.tl-o{font-family:'DM Mono',monospace;font-size:.52rem;letter-spacing:.1em;color:var(--mid);text-transform:uppercase;margin-bottom:9px;}
-.tl-tx{font-family:'DM Mono',monospace;font-size:.59rem;line-height:1.9;color:var(--mid);max-width:580px;}
+.tl-d{font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.22em;color:var(--mid);margin-bottom:7px;text-transform:uppercase;}
+.tl-r{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--navy);margin-bottom:4px;}
+.tl-o{font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.08em;color:var(--mid);text-transform:uppercase;margin-bottom:10px;}
+.tl-tx{font-family:'DM Mono',monospace;font-size:.8rem;line-height:1.9;color:var(--mid);max-width:640px;}
 .tl-tx em{font-style:italic;color:var(--navy);}
-.tl-b{display:inline-block;background:var(--navy);color:var(--white);font-family:'DM Mono',monospace;font-size:.4rem;letter-spacing:.14em;text-transform:uppercase;padding:3px 10px;margin-top:9px;}
+.tl-b{display:inline-block;background:var(--navy);color:var(--white);font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;margin-top:10px;}
 
 /* ══ 06 CONVICTIONS — navy, accordéon ══ */
 .convictions{background:var(--navy);padding:120px 0;}
@@ -218,13 +218,16 @@ section{position:relative;z-index:1;}
 .va-h{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4.2vw,4rem);font-weight:900;line-height:1.02;color:var(--navy);margin-bottom:8px;}
 .va-h em{font-style:italic;color:var(--mid);}
 .va-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(11,25,87,.1);}
+.va-full{background:var(--blue);padding:44px 48px;border-top:3px solid var(--mid);margin-top:1px;display:flex;align-items:center;gap:48px;}
+.va-full-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;line-height:1.7;color:var(--navy);flex:1;}
+.va-full-sig{font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);white-space:nowrap;}
 .vac{background:var(--blue);padding:34px 30px;border-top:2px solid transparent;transition:background .35s,border-color .35s;cursor:default;}
 .vac:hover{background:var(--white);border-top-color:var(--mid);}
 .vac-n{font-family:'Bebas Neue',sans-serif;font-size:2.5rem;color:rgba(11,25,87,.1);line-height:1;margin-bottom:4px;transition:color .3s;}
 .vac:hover .vac-n{color:var(--mid);}
-.vac-t{font-family:'Playfair Display',serif;font-size:.92rem;font-weight:700;color:var(--navy);margin-bottom:4px;}
-.vac-sub{font-family:'DM Mono',monospace;font-size:.62rem;color:var(--mid);margin-bottom:9px;font-style:italic;}
-.vac-p{font-family:'DM Mono',monospace;font-size:.72rem;line-height:1.85;color:var(--mid);}
+.vac-t{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:6px;}
+.vac-sub{font-family:'DM Mono',monospace;font-size:.72rem;color:var(--mid);margin-bottom:10px;font-style:italic;}
+.vac-p{font-family:'DM Mono',monospace;font-size:.82rem;line-height:1.85;color:var(--mid);}
 
 /* ══ 08 SYNERGIE — navy, cartes ══ */
 .enjeux{background:var(--navy);padding:120px 0;}
@@ -233,12 +236,12 @@ section{position:relative;z-index:1;}
 .ej-h span{color:var(--mid);display:block;}
 .ej-intro{font-family:'DM Mono',monospace;font-size:.72rem;line-height:1.9;color:var(--mid);}
 .ej-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(208,227,255,.07);}
-.ejc{background:var(--navy);padding:34px 28px;border-left:3px solid transparent;transition:background .3s,border-color .3s;cursor:default;}
+.ejc{background:var(--navy);padding:42px 36px;border-left:3px solid transparent;transition:background .3s,border-color .3s;cursor:default;}
 .ejc:hover{background:rgba(208,227,255,.04);border-left-color:var(--mid);}
 .ejc-n{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:rgba(208,227,255,.05);line-height:1;margin-bottom:4px;}
-.ejc-tag{font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);margin-bottom:9px;padding-bottom:9px;border-bottom:1px solid rgba(208,227,255,.08);}
-.ejc-t{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:var(--white);margin-bottom:5px;}
-.ejc-sub{font-family:'DM Mono',monospace;font-size:.62rem;color:rgba(208,227,255,.5);margin-bottom:9px;font-style:italic;}
+.ejc-tag{font-family:'DM Mono',monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:11px;padding-bottom:11px;border-bottom:1px solid rgba(208,227,255,.08);}
+.ejc-t{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:8px;}
+.ejc-sub{font-family:'DM Mono',monospace;font-size:.76rem;color:rgba(208,227,255,.5);margin-bottom:10px;font-style:italic;}
 .ejc-p{font-family:'DM Mono',monospace;font-size:.72rem;line-height:1.85;color:var(--mid);}
 
 /* ══ 09 INSPIRATIONS — blanc ══ */
@@ -480,6 +483,12 @@ footer{border-top:1px solid rgba(208,227,255,.08);padding:22px 52px;background:v
       <div class="vac rv d2"><div class="vac-n">03</div><div class="vac-t">L'exigence du détail</div><div class="vac-sub">La rigueur comme posture, la discrétion comme principe</div><div class="vac-p">Héritée de la discipline orchestrale, ma rigueur est un réflexe. Dans le cadre sensible des RH, je garantis une précision absolue dans le traitement des données et une éthique de la confidentialité sans faille. Je considère la fiabilité technique comme le socle indispensable de la crédibilité du service.</div></div>
       <div class="vac rv"><div class="vac-n">04</div><div class="vac-t">Agilité et engagement long terme</div><div class="vac-sub">Une flexibilité totale au service de la continuité pédagogique</div><div class="vac-p">Mon cursus à distance via l'école Studi n'est pas seulement un choix de formation, c'est un choix d'efficacité. Sans contrainte de rythme imposé, je garantis une disponibilité totale pour m'adapter aux flux du service. Je ne cherche pas une validation de diplôme, mais une construction de carrière durable à vos côtés.</div></div>
       <div class="vac rv d1"><div class="vac-n">05</div><div class="vac-t">Force de singularité</div><div class="vac-sub">Une mixité de parcours au service de l'innovation RH</div><div class="vac-p">Flûtiste, entrepreneuse et polynésienne : mon profil atypique est le reflet de la diversité que le Groupe valorise. J'apporte un regard neuf, capable de décentrer les perspectives tout en restant profondément fidèle à l'ADN mutualiste. Ma singularité est une force pour enrichir la culture d'entreprise sans jamais la dénaturer.</div></div>
+    </div>
+    <div class="va-full rv">
+      <div class="va-full-quote">« La valeur d'une personne ne se mesure pas à son parcours, mais à ce qu'elle choisit d'en faire. Ce que j'apporte au Crédit Mutuel, c'est une trajectoire construite avec intention — au service d'une maison de carrière. »</div>
+      <div class="va-full-sig">Emilie-Eeva<br>Votre future alternante RH</div>
+    </div>
+    <div style="display:none">
     </div>
   </div>
 </section>
